@@ -6,6 +6,8 @@ toc-location: right
 
 ::: {.about-portrait-wrap}
 ![Sei Shishido](/assets/images/about/about-portrait.jpg){.about-portrait fig-alt="Sei Shishido portrait"}
+
+[Photo by Hiroki Yamaguchi]{.about-portrait-credit}
 :::
 
 ## Profile
@@ -38,6 +40,7 @@ Antimonopoly law, U.S. antitrust law and EU competition law; digital platforms; 
 | Apr 2014–Mar 2016 | Master's program, Private Law, Graduate School of Law | Aoyama Gakuin University |
 | Sep 2012–Jul 2013 | Exchange student | University of Oregon |
 | Apr 2010–Mar 2014 | Department of Law, Faculty of Law | Aoyama Gakuin University |
+| Mar 2010 | Graduated | Aoyama Gakuin Senior High School |
 
 ## Awards
 

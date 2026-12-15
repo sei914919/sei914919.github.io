@@ -1,0 +1,23 @@
+---
+title: Designing Remedies for Antimonopoly Act Violations in Dynamic Markets
+date: '2026-12-07'
+description: At the Telecommunications Law Subcommittee of the Study Group on Information and Communications Law (Institute for Information and Communications Policy, Ministry of Internal Affairs and Communications), I presented on designing remedies for Antimonopoly Act violations in dynamic markets.
+work: true
+type: Presentation
+venue: Study Group on Information and Communications Law, Telecommunications Law Subcommittee (FY2026 1st meeting, online), Institute for Information and Communications Policy, Ministry of Internal Affairs and Communications
+external-url: https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html
+categories:
+- Presentation
+---
+
+On December 7, I gave a presentation titled "Designing Remedies for Antimonopoly Act Violations in Dynamic Markets" at the first FY2026 meeting of the Telecommunications Law Subcommittee of the Study Group on Information and Communications Law, hosted by the Institute for Information and Communications Policy of the Ministry of Internal Affairs and Communications. The meeting was held online, and Professor 武田邦宣 (Osaka University) kindly served as commentator. The meeting announcement and the handouts are available on the Ministry's website ([announcement](https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_kaisai.html), [handouts](https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html); in Japanese).
+
+The design of remedies is a theme I have been working on since [my presentation on the U.S. Google case at the Shojihomu Antimonopoly Law Study Group](/en/blog/posts/2025-11-01-google-remedies/) last year, and I also took it up in [my presentation in Korea](/en/blog/posts/2026-09-18-korea-japan-conference/) in September, comparing it with the JFTC's Google order and MC Data Plus order. This presentation builds on that work.
+
+How to design remedies for Antimonopoly Act violations in fast-changing markets, where innovation is a key competitive factor, has hardly been discussed in Japan. The content of cease-and-desist orders is left to the JFTC's discretion, and the standard for what counts as a "necessary measure" has not been sufficiently examined. Comparing the remedies in the Japanese and U.S. Google cases, I identified two issues with Japanese cease-and-desist orders: what is to be restored depends on which violation is found, and there is no mechanism for revisiting the measures after an order is issued. I then considered how remedies should be designed, including their relationship with the Mobile Software Competition Act.
+
+I would like to thank Professor 武田, the members of the study group, and the staff of the Ministry who organized the meeting.
+
+::: {.translation-note}
+This post was translated from the [Japanese original](/blog/posts/2026-12-07-soumu-remedies/).
+:::

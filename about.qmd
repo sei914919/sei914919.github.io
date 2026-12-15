@@ -6,6 +6,8 @@ toc-location: right
 
 ::: {.about-portrait-wrap}
 ![Sei Shishido](/assets/images/about/about-portrait.jpg){.about-portrait fig-alt="Sei Shishido portrait"}
+
+[Photo by Hiroki Yamaguchi]{.about-portrait-credit}
 :::
 
 ## プロフィール
@@ -38,6 +40,7 @@ toc-location: right
 | 2014年4月〜2016年3月 | 法学研究科 私法専攻 博士前期課程 | 青山学院大学大学院 |
 | 2012年9月〜2013年7月 | 派遣交換留学生 | University of Oregon |
 | 2010年4月〜2014年3月 | 法学部 法学科 | 青山学院大学 |
+| 2010年3月 | 卒業 | 青山学院高等部 |
 
 ## 受賞
 

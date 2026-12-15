@@ -1,7 +1,7 @@
 ---
 title: 'Tying of Radio Ratings Data and Section 2 of the Sherman Act: Cumulus Media v. Nielsen'
 date: '2026-11-07'
-description: At the Shojihomu Antimonopoly Law Study Group, I presented on Cumulus Media v. Nielsen, a U.S. case in which the tying of radio ratings data was held to violate Section 2 of the Sherman Act.
+description: At the Shojihomu Antimonopoly Law Study Group, I presented on Cumulus Media v. Nielsen, a U.S. case on the tying of radio audience ratings data.
 work: true
 type: Presentation
 venue: Shojihomu Antimonopoly Law Study Group
@@ -9,9 +9,13 @@ categories:
 - Presentation
 ---
 
-At the Shojihomu Antimonopoly Law Study Group, I gave a presentation titled "Tying of Radio Ratings Data and Section 2 of the Sherman Act."
+On November 7, I gave a presentation titled "Tying of Radio Ratings Data and Section 2 of the Sherman Act" at the Shojihomu Antimonopoly Law Study Group. The subject was the U.S. case Cumulus Media v. Nielsen.
 
-The case was brought by Cumulus Media, a radio station operator, against Nielsen, which sells radio ratings data. Nielsen adopted a policy of selling its national ratings data only if the buyer also purchased its local data in every market where the buyer operates. The district court treated this as a tie and granted a preliminary injunction, and the Second Circuit affirmed in July 2026. The presentation focused on the district court's preliminary injunction decision and referred to the Second Circuit's opinion where needed.
+Cumulus, which operates radio stations, sought a preliminary injunction against Nielsen, a provider of radio audience ratings data, alleging that Nielsen violated Section 2 of the Sherman Act by tying its nationwide data to its local data, effectively making the nationwide data unavailable on a standalone basis. One of the key issues was so-called constructive tying, in which a firm effectively forces a tie by setting an extremely high standalone price.
+
+In the presentation, I focused on the district court's decision granting the preliminary injunction, and discussed the parts of the Second Circuit's July 2026 judgment affirming it that bear on whether a tie was established. I also touched on subsequent developments, including the order enforcing the injunction and the petition for certiorari to the Supreme Court.
+
+I am grateful to the members of the study group for their questions and comments.
 
 ::: {.translation-note}
 This post was translated from the [Japanese original](/blog/posts/2026-11-07-cumulus-nielsen/).

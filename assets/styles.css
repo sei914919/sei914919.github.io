@@ -417,6 +417,14 @@ main.content:has(.project-grid) > * {
   display: none;
 }
 
+.about-portrait-credit {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  color: var(--bs-secondary-color, #888);
+  text-align: right;
+}
+
 .about-portrait {
   width: 100%;
   height: auto;
